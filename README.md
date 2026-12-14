@@ -15,6 +15,7 @@
 - [Troubleshooting](#troubleshooting)
 - [Known Issues](#known-issues)
 - [Potential Improvements](#potential-improvements)
+- [License](#license)
 
 ## Overview
 **Flask-Backend-Productivity-App** is the backend API for a study log. Users create an account, log in and record what they have studied. Each study log has a **topic** and a **summary**, and belongs to one user. Users can only see and change their own logs.
@@ -328,3 +329,27 @@ Insomnia saves the session cookie, so log in first. A good order:
 - Add a date to each study log
 - Add search by topic
 - Add `pytest` tests
+
+## License
+
+MIT License
+
+Copyright (c) 2026 dennohlimo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

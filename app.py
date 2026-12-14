@@ -113,8 +113,20 @@ class Me(Resource):
 
 class StudyLogs(Resource):
     def get(self):
-        logs = StudyLog.query.filter_by(user_id=session["user_id"]).all()
-        return  StudyLogSchema(many=True).dump(logs), 200
+        page = request.args.get("page", 1, type=int)
+        per_page = request.args.get("per_page", 5, type=int)
+
+        pagination = StudyLog.query.filter_by(user_id=session["user_id"]).paginate(
+            page=page, per_page=per_page, error_out=False
+        )
+
+        return {
+            "page": pagination.page,
+            "per_page": pagination.per_page,
+            "total": pagination.total,
+            "total_pages": pagination.pages,
+            "items": StudyLogSchema(many=True).dump(pagination.items)
+        }, 200
 
     def post(self):
         data = request.get_json(silent=True) or {}

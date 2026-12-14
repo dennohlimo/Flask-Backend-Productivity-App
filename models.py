@@ -36,7 +36,7 @@ class StudyLog(db.Model):
     summary = db.Column(db.String, nullable=False)
     user_id = db.Column(db.Integer, db.ForeignKey("users.id"), nullable=False)
 
-    user = db.relationship("user", back_populates="study_logs")
+    user = db.relationship("User", back_populates="study_logs")
 
     def __repr__ (self):
         return f"StudyLog {self.topic}, ID {self.id}"
